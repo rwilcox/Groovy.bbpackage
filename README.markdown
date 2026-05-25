@@ -1,25 +1,38 @@
 # Groovy.bbpackage
 
-Support for the [Groovy](http://www.groovy-lang.org/) programming language.
+A [BBEdit](https://www.barebones.com/products/bbedit/) package for the [Groovy](https://groovy-lang.org/) programming language.
 
-There's not really much here, so I welcome improvements.
+## Requirements
 
-# Installation
+- macOS 12 (Monterey) or later
+- BBEdit 15 or later
+- Python 3 (included with macOS) — for the text filter
+
+## Features
+
+- **Syntax coloring** — All Groovy 4.x keywords (including `trait`, `var`, `sealed`, `record`, `permits`, `yields`) and common GDK built-in names
+- **Function navigation** — Classes, interfaces, traits, enums, and methods appear in the function popup
+- **Text completion** — Keywords and predefined symbols offered in code context
+- **Un/Comment** — Line (`//`) and block (`/* */`) comment toggling via Text > Un/Comment Selection
+- **File extensions** — `.groovy`, `.gradle`, `.gvy`, `.gy`, `.gsh`
+- **Text filter** — "Only Groovy Stacktrace" strips Java/JDK internals from stack traces
+
+## Installation
 
 ```
-$ cd Library/Application\ Support/BBEdit/
-$ mkdir Packages # if it doesn't already exists
-$ cd Packages
-$ git clone https://github.com/rwilcox/Groovy.bbpackage.git
+cd ~/Library/Application\ Support/BBEdit/
+mkdir -p Packages
+cd Packages
+git clone https://github.com/rwilcox/Groovy.bbpackage.git
 ```
 
-And restart BBEdit.
+Restart BBEdit.
 
-# Contributing
+## Contributing
 
 Please feel free to contribute.
 
-# License
+## License
 
 Public domain, unless otherwise stated in the source file.
 

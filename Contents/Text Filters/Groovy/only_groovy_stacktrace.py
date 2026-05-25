@@ -1,4 +1,4 @@
-#!/usr/bin/env python
+#!/usr/bin/env python3
 
 """
 All my Groovy stack traces have all this Java from either the Groovy implementation or
@@ -14,10 +14,10 @@ lastWasEmpty = False
 
 for line in fileinput.input():
 	if (line.find(".java:") == -1) and (line.find("Native Method") == -1):
-		if lastWasEmpty == True:
-			print
+		if lastWasEmpty:
+			print()
 			lastWasEmpty = False
-		print line,
+		print(line, end='')
 	else:
 		lastWasEmpty = True
-		print ".",
+		print(".", end='')
